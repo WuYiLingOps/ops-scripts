@@ -44,7 +44,7 @@
   - Docker化部署
 
 - [软件安装脚本 (InstallSoftScript/)](InstallSoftScript/)
-  - [MySQL安装脚本](#mysql安装脚本)
+  - [数据库安装脚本](#数据库安装脚本)
   - [Docker安装脚本](#docker安装脚本)
   - [Kubernetes安装脚本](#kubernetes安装脚本)
   - [Redis安装脚本](#redis安装脚本)
@@ -153,9 +153,9 @@ Jenkins自动化部署脚本集合，涵盖Go、Java、前端等多种项目类�
 
 **目录：** [`InstallSoftScript/`](InstallSoftScript/)
 
-#### MySQL安装脚本
+#### 数据库安装脚本
 
-**目录：** [`InstallSoftScript/mysql/`](InstallSoftScript/mysql/)
+**目录：** [`InstallSoftScript/databases/`](InstallSoftScript/databases/)
 
 | 脚本文件 | 说明 |
 |---------|------|
@@ -168,6 +168,7 @@ Jenkins自动化部署脚本集合，涵盖Go、Java、前端等多种项目类�
 | `install_compile_make_mysql8_0.bash` | 源码编译安装MySQL8.0（编译时间过久，谨慎选择） |
 | `install-mysql-interactive.sh` | MySQL交互式安装脚本 |
 | `update_gcc_cmake_install_MYSQL8.bash` | CentOS下更新GCC并源码编译安装MySQL8.0 |
+| `postgresql_pgdg_install.sh` | Ubuntu/Debian下通过PGDG APT源安装PostgreSQL，支持安装/卸载/状态查看/重置密码，数据统一存放在 /data/postgresql |
 
 #### Docker安装脚本
 
@@ -319,7 +320,7 @@ Jenkins自动化部署脚本集合，涵盖Go、Java、前端等多种项目类�
 bash system_init/centos_initialization.bash
 
 # 安装MySQL
-bash InstallSoftScript/mysql/install_mysql8_0_bin.bash
+bash InstallSoftScript/databases/install_mysql8_0_bin.bash
 
 # 管理Hive服务
 bash BigDataScript/hiveservices.bash start
