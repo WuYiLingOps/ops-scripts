@@ -162,7 +162,6 @@ Jenkins自动化部署脚本集合，涵盖Go、Java、前端等多种项目类�
 | `install_mysql5_7.bash` | CentOS下安装MySQL5.7，可选择安装方式 |
 | `install_mysql5_7_bin.bash` | CentOS下二进制安装MySQL5.7 |
 | `install_mysql5_7_Multi-instance.bash` | CentOS下二进制安装MySQL5.7并实现多实例 |
-| `install_mysql8_0_bin.bash` | CentOS下二进制安装MySQL8.0 |
 | `install_mysql8_0_Multi-instance.bash` | CentOS下源码编译安装MySQL8.0并实现多实例 |
 | `install_compile_make_mysql5_7.bash` | 源码编译安装MySQL5.7（编译时间过长，谨慎选择） |
 | `install_compile_make_mysql8_0.bash` | 源码编译安装MySQL8.0（编译时间过久，谨慎选择） |
@@ -177,10 +176,6 @@ Jenkins自动化部署脚本集合，涵盖Go、Java、前端等多种项目类�
 | 脚本文件 | 说明 |
 |---------|------|
 | `install_docker.bash` | 自动识别系统类型(CentOS/Ubuntu)并使用对应包管理器(YUM/APT)在线安装Docker，支持版本选择、镜像加速配置 |
-| `centos_install_docker_yum.bash` | CentOS/Rocky环境下使用YUM包管理器在线安装Docker |
-| `centos_install_docker_bin.bash` | CentOS环境下二进制方式安装Docker，支持自定义数据存储目录 |
-| `ubuntu_install_docker_apt.bash` | Ubuntu环境下使用APT包管理器在线安装Docker，支持删除旧版本、配置阿里云镜像源加速 |
-| `ubuntu_install_docker_bin.bash` | Ubuntu环境下简易二进制安装Docker |
 | `install_docker_offline.bash` | Docker离线安装脚本 |
 | `install_harbor.bash` | Ubuntu / CentOS 下安装harbor |
 
@@ -320,7 +315,7 @@ Jenkins自动化部署脚本集合，涵盖Go、Java、前端等多种项目类�
 bash system_init/centos_initialization.bash
 
 # 安装MySQL
-bash InstallSoftScript/databases/install_mysql8_0_bin.bash
+bash InstallSoftScript/databases/install-mysql-interactive.sh
 
 # 管理Hive服务
 bash BigDataScript/hiveservices.bash start
