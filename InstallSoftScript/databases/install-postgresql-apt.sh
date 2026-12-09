@@ -4,15 +4,15 @@
 #Author:           YiLing Wu (hj)
 #email:            huangjing510@126.com
 #Date:             2026-12-08 21:30:06
-#FileName:         postgresql_pgdg_install.sh
+#FileName:         install-postgresql-apt.sh
 #URL:              https://script.huangjingblog.cn
 #Description:      PostgreSQL apt 源安装脚本
 #                  Ubuntu/Debian
 #                  默认所有数据、日志、备份和凭据均放在 /data/postgresql 下
-#                  使用方式：sudo bash postgresql_pgdg_install.sh install
-#                  卸载方式：sudo bash postgresql_pgdg_install.sh uninstall
-#                  查看状态：sudo bash postgresql_pgdg_install.sh status
-#                  重置密码：sudo bash postgresql_pgdg_install.sh reset-password 
+#                  使用方式：sudo bash install-postgresql-apt.sh install
+#                  卸载方式：sudo bash install-postgresql-apt.sh uninstall
+#                  查看状态：sudo bash install-postgresql-apt.sh status
+#                  重置密码：sudo bash install-postgresql-apt.sh reset-password
 #Copyright (C):    2026 All rights reserved
 #********************************************************************
 
@@ -602,7 +602,7 @@ write_pg_hba() {
   log "写入 PostgreSQL 认证配置：${HBA_FILE}。"
 
   cat > "${HBA_FILE}" <<EOF_HBA
-# 由 postgresql_pgdg_install.sh 生成
+# 由 install-postgresql-apt.sh 生成
 # local postgres 使用 peer，便于本机 root/runuser 运维
 # 业务访问默认使用 ${PASSWORD_ENCRYPTION}
 
@@ -676,7 +676,7 @@ write_profile() {
   log "写入 PostgreSQL PATH 配置。"
 
   cat > /etc/profile.d/postgresql.sh <<EOF_PROFILE
-# 由 postgresql_pgdg_install.sh 生成
+# 由 install-postgresql-apt.sh 生成
 export PGHOME=${INSTALL_LINK}
 export PGDATA=${DATA_DIR}
 export PGPORT=${POSTGRES_PORT}
