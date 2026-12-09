@@ -245,6 +245,7 @@ Jenkins自动化部署脚本集合，涵盖Go、Java、前端等多种项目类�
 | `install_nexus.sh` | 自动化安装Nexus（适配CentOS/Rocky/Ubuntu） |
 | `install_zabbix.bash` | Zabbix服务端安装脚本（支持7.0/7.2/7.4版本） |
 | `install-zabbix-agent2.bash` | CentOS环境下安装Zabbix Agent2客户端 |
+| `switch_apt_source.sh` | Ubuntu APT源切换脚本（Nexus私服/中科大/清华TUNA/阿里云），自动识别系统版本代号，适配classic与deb822两种格式，支持交互菜单与备份恢复 |
 
 ### 大数据脚本
 
