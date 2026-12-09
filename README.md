@@ -167,7 +167,7 @@ Jenkins自动化部署脚本集合，涵盖Go、Java、前端等多种项目类�
 | `install_compile_make_mysql8_0.bash` | 源码编译安装MySQL8.0（编译时间过久，谨慎选择） |
 | `install-mysql-interactive.sh` | MySQL交互式安装脚本 |
 | `update_gcc_cmake_install_MYSQL8.bash` | CentOS下更新GCC并源码编译安装MySQL8.0 |
-| `postgresql_pgdg_install.sh` | Ubuntu/Debian下通过PGDG APT源安装PostgreSQL，支持安装/卸载/状态查看/重置密码，数据统一存放在 /data/postgresql |
+| `install-postgresql-apt.sh` | Ubuntu/Debian下通过PGDG APT源安装PostgreSQL，支持安装/卸载/状态查看/重置密码，数据统一存放在 /data/postgresql |
 
 #### Docker安装脚本
 
